@@ -3,7 +3,7 @@ title: Repertoire
 templateEngineOverride: njk
 ---
 
-{% set pastSeasons = seasonConcerts.slice(0, seasonConcerts.length - 1).reverse() %}
+{% set pastSeasons = seasonConcerts.slice(0, seasonConcerts.length).reverse() %}
 
 <h1>Repertoire</h1>
 

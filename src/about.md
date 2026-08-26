@@ -2,17 +2,7 @@
 title: About
 ---
 
-# About
-
-<img class="about-bio-photo" src="https://res.cloudinary.com/pianosnake/image/upload/w_400/v1781382232/orion-roosevelt_uodxm2.webp" alt="The Orion Ensemble">
-
-Recognized as one of Chicago’s finest chamber music groups, THE ORION ENSEMBLE has been performing since 1992. John von Rhein of the Chicago Tribune called Orion “*one of Chicago’s most vibrant, versatile and distinctive ensembles.*” With the possibilities inherent in its unique combination of instruments—piano, string trio and clarinet—Orion offers exciting interpretations of standard repertoire, introduces audiences to rarely performed masterpieces and inspires composers with commissions for new works. "*One of the finest musical groups in Chicago. The members are all extraordinary musicians*”. (Joseph Cuniff, Hyde Park Herald)
-
-The Orion Ensemble boasts a roster of superb musicians who have performed throughout North America, Europe and Asia, as an ensemble and individually in solo, orchestral and other chamber music roles. In Chicago, Orion presents a four-concert series in three venues, is heard regularly on the broadcast series “Live from WFMT” and appears frequently on the Chicago Cultural Center’s Lunchbreak Series “Classical Mondays.” Orion has been Artist in Residence at Roosevelt University and the OPUS Music camp, and is presently Resident Ensemble at the Music Institute of Chicago.
-
-Orion programs diverse works ranging from Mozart, Beethoven and Brahms to William Bolcom, Chick Corea, Paul Schoenfield, Augusta Read Thomas and other living composers, offering audiences a remarkably broad chamber music experience. Orion’s expansive commitment to chamber music embraces the works of the classical through modern standard repertoire as well as an extensive range of new pieces for piano quartet and clarinet. Orion continues to inspire composers with commissions for new works written especially for its unique combination of instruments. As the Chicago Tribune’s John von Rhein wrote, “*It seems like only yesterday that a remarkable chamber group of musicians calling itself the Orion Ensemble was born. The Orions ... quickly established themselves as one of the Chicago area’s most vibrant, versatile and distinctive ensembles, at home in every period but especially committed to enlarging the repertory of its unusual combination of piano quartet and clarinet.*”
-
-“*The performances by the Orion Ensemble are extremely fine. Balances in mixed ensembles such as this, particularly with a piano involved, always are a bit tricky, but not here. Everything falls naturally into place, and the interpretations are unfailingly lively and stylish.*” ( David Hurwitz, ClassicsToday.com)
+# Musicians
 
 <h2 class="about-bio-heading">Florentina Râmniceanu</h2>
 

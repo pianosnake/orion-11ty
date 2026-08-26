@@ -21,47 +21,20 @@ templateEngineOverride: njk
 
 		<music-player class="home-music-player" audio-files='{{ playlist | json | safe }}'></music-player>
 
-		<section class="home-intro">
-			<p class="home-kicker">Welcome to Orion's 2025-26 Season!</p>
-			<p>We are delighted to bring you our 33rd season of fantastic chamber music, filled with Orion specialties: classic beloved pieces, new discoveries, forgotten gems and a world premiere.</p>
-			<p>In addition to performing iconic works by Bach, Mozart, Haydn, Brahms, Beethoven and Arensky, we are sharing wonderful pieces we have never played on our series, as well as a world premiere composition by Chicago's very own Ephraim Champion, selections from Sebastian Huydts' music and the glorious Schumann Piano Quintet.</p>
-			<p>We are pleased to return as Resident Ensemble at the Music Institute of Chicago this season, performing each of our concert programs at Nichols Concert Hall.</p>
-			<p>We are looking forward to seeing you and hope that our performances will inspire and uplift you.</p>
-			<p>— Kathy, Florentina, Diana and Judy</p>
-		</section>
 	</div>
 
 	<section class="home-season home-season--sidebar">
-		<h2>{{ currentSeason.seasonTitle }}</h2>
-		<div class="home-calendar-grid">
-			{% for concert in currentSeason.items %}
-				<a class="home-calendar-link" href="/concerts/{{ currentSeason.id }}/{{ concert.id }}/">
-					<concert-calendar title="{{ concert.title }}" date1="{{ concert.performances[0].dateTime }}" date2="{{ concert.performances[1].dateTime }}" date3="{{ concert.performances[2].dateTime }}"></concert-calendar>
-				</a>
-			{% endfor %}
-		</div>
-		<p class="home-season-note">{{ currentSeason.seasonNote }}</p>
-     <div class="home-season-note">
-    Subscribe to our Newsletter
-    <form name="ccoptin" action="https://visitor.constantcontact.com/d.jsp" method="post" target="_blank"><input
-        type="hidden" name="m" value="1101978851793"><input type="hidden" name="p" value="oi"><input class="text"
-        type="text" name="ea" size="20" value="" placeholder="email"><input class="button " type="submit"
-        name="Subscribe" value="Subscribe"></form>
-  </div>
+		<h2>Welcome!</h2>
+		<section class="home-intro">
+			<p>Recognized as one of Chicago’s finest chamber music groups, THE ORION ENSEMBLE has been performing since 1992. John von Rhein of the Chicago Tribune called Orion “one of Chicago’s most vibrant, versatile and distinctive ensembles.” With the possibilities inherent in its unique combination of instruments—piano, string trio and clarinet—Orion offers exciting interpretations of standard repertoire, introduces audiences to rarely performed masterpieces and inspires composers with commissions for new works. "One of the finest musical groups in Chicago. The members are all extraordinary musicians”. (Joseph Cuniff, Hyde Park Herald)
+      <p>The Orion Ensemble boasts a roster of superb musicians who have performed throughout North America, Europe and Asia, as an ensemble and individually in solo, orchestral and other chamber music roles. In Chicago, Orion has presented a yearly 4 concert series for the past 33 years, and continues to be  heard on the broadcast series “Live from WFMT.” Orion has been Artist in Residence at Roosevelt University and the OPUS Music camp, and was Resident Ensemble at the Music Institute of Chicago.
+      <p>Orion programs diverse works ranging from Mozart, Beethoven and Brahms to William Bolcom, Chick Corea, Paul Schoenfield, Augusta Read Thomas and other living composers, offering audiences a remarkably broad chamber music experience. Orion’s expansive commitment to chamber music embraces the works of the classical through modern standard repertoire as well as an extensive range of new pieces for piano quartet and clarinet. Orion continues to inspire composers with commissions for new works written especially for its unique combination of instruments.
+		</section>
 	</section>
 
  
 </section>
 
 <section class="home-story">
-	<h1>ORION STORY</h1>
-	<p>Thirty-three years ago, three young artists who were passionate about chamber music decided to present a concert of chamber works for violin, clarinet and piano-an unusual combination at the time-with so many new possibilities. Shortly after their first appearance, Orion included viola and cello, and the possibilities became endless.</p>
-	<p>Together with you, our audiences, the Orion Ensemble became a landmark in Chicago's rich cultural life, and through our live broadcasts on WFMT and streaming, we are reaching people throughout the world. Our Twilight of the Romantics CD (Cedille Records) received high praises from Gramophone magazine in London. We collaborated with some of the world's most acclaimed artists, including Dale Clevenger, Alex Klein, Michel Debost, Ian Maksin, Julia Bentley, Stephen Boe, Mathias Tacke, Patrice Michaels, Julian Gray, Kuang-Hao Huang and many more. We created a unique and robust educational partnership program that inspires young musicians.</p>
-	<p>And, most importantly, we expanded the repertoire for this instrumentation; we have premiered dozens of works written for us by composers including Augusta Read Thomas, Robert Kritz, Sebastian Huydts, Justinian Tamusuza, Jackson Berkey, Ilya Levinson, James Wintle, Miguel De La Cerna, Bradley Williams and so many others.</p>
-	<p>We couldn't have done it without you, our incredible audiences, board members and supporters, along with the Illinois Arts Council and the John R. Halligan Charitable Fund.</p>
-	<p>The powerful intimacy of chamber music has been at the heart of our fantastic journey, and we once again extend our deepest gratitude to all our musicians, sponsors, music teachers, donors and volunteers who have contributed to our success.</p>
-	<p>THE JOURNEY CONTINUES!</p>
-	<p>We are so happy to have you with us for Orion's 33rd season, promising a musical celebration to be remembered!</p>
-	<p>Please subscribe to our entire season filled with beloved chamber music works and join us for our Spring Benefit on March 8, 2026 at the New England Congregational Church in Aurora, following our 3:00 PM concert. Orion's musicians and guests are looking forward to sharing our beautiful music with all of you!</p>
-	<p>— Florentina, Kathy, Judy and Diana</p>
+	
 </section>
