@@ -20,21 +20,46 @@ templateEngineOverride: njk
 		</slide-show>
 
 		<music-player class="home-music-player" audio-files='{{ playlist | json | safe }}'></music-player>
-
 	</div>
 
-	<section class="home-season home-season--sidebar">
-		<h2>Welcome!</h2>
-		<section class="home-intro">
-			<p>Recognized as one of Chicago’s finest chamber music groups, THE ORION ENSEMBLE has been performing since 1992. John von Rhein of the Chicago Tribune called Orion “one of Chicago’s most vibrant, versatile and distinctive ensembles.” With the possibilities inherent in its unique combination of instruments—piano, string trio and clarinet—Orion offers exciting interpretations of standard repertoire, introduces audiences to rarely performed masterpieces and inspires composers with commissions for new works. "One of the finest musical groups in Chicago. The members are all extraordinary musicians”. (Joseph Cuniff, Hyde Park Herald)
-      <p>The Orion Ensemble boasts a roster of superb musicians who have performed throughout North America, Europe and Asia, as an ensemble and individually in solo, orchestral and other chamber music roles. In Chicago, Orion has presented a yearly 4 concert series for the past 33 years, and continues to be  heard on the broadcast series “Live from WFMT.” Orion has been Artist in Residence at Roosevelt University and the OPUS Music camp, and was Resident Ensemble at the Music Institute of Chicago.
-      <p>Orion programs diverse works ranging from Mozart, Beethoven and Brahms to William Bolcom, Chick Corea, Paul Schoenfield, Augusta Read Thomas and other living composers, offering audiences a remarkably broad chamber music experience. Orion’s expansive commitment to chamber music embraces the works of the classical through modern standard repertoire as well as an extensive range of new pieces for piano quartet and clarinet. Orion continues to inspire composers with commissions for new works written especially for its unique combination of instruments.
-		</section>
+	<section class="home-welcome">
+		<p class="home-eyebrow">Chicago chamber music since 1992</p>
+		<h1 class="home-title">Welcome!</h1>
+		<div class="home-intro">
+			<p class="home-lead">Recognized as one of Chicago’s finest chamber music groups, THE ORION ENSEMBLE has been performing since 1992. With the possibilities inherent in its unique combination of instruments—piano, string trio and clarinet—Orion offers exciting interpretations of standard repertoire, introduces audiences to rarely performed masterpieces and inspires composers with commissions for new works.</p>
+			<p>The Orion Ensemble boasts a roster of superb musicians who have performed throughout North America, Europe and Asia, as an ensemble and individually in solo, orchestral and other chamber music roles. In Chicago, Orion has presented a yearly 4 concert series for the past 33 years, and continues to be heard on the broadcast series “Live from WFMT.” Orion has been Artist in Residence at Roosevelt University and the OPUS Music camp, and was Resident Ensemble at the Music Institute of Chicago.</p>
+		</div>
 	</section>
-
- 
 </section>
 
-<section class="home-story">
-	
+<section class="home-quotes">
+	<figure class="home-quote">
+		<blockquote>One of Chicago’s most vibrant, versatile and distinctive ensembles.</blockquote>
+		<figcaption>John von Rhein, <cite>Chicago Tribune</cite></figcaption>
+	</figure>
+	<figure class="home-quote">
+		<blockquote>One of the finest musical groups in Chicago. The members are all extraordinary musicians.</blockquote>
+		<figcaption>Joseph Cuniff, <cite>Hyde Park Herald</cite></figcaption>
+	</figure>
+</section>
+
+<section class="home-cards">
+	<a class="home-card" href="/about/">
+		<span class="home-card-kicker">The ensemble</span>
+		<h2>Meet the musicians</h2>
+		<p>Four musicians, one distinctive sound: piano, violin, cello and clarinet, playing together for more than three decades.</p>
+		<span class="home-card-link">About Orion →</span>
+	</a>
+	<a class="home-card" href="/repertoire/">
+		<span class="home-card-kicker">The music</span>
+		<h2>A remarkably broad repertoire</h2>
+		<p>From Mozart, Beethoven and Brahms to William Bolcom, Chick Corea, Paul Schoenfield, Augusta Read Thomas and other living composers.</p>
+		<span class="home-card-link">Browse past seasons →</span>
+	</a>
+	<a class="home-card" href="/contact/">
+		<span class="home-card-kicker">Stay in touch</span>
+		<h2>Get in touch</h2>
+		<p>Questions about concerts, bookings or supporting the ensemble? We’d love to hear from you.</p>
+		<span class="home-card-link">Contact us →</span>
+	</a>
 </section>

@@ -34,7 +34,16 @@
         fill: currentColor;
       }
       .button, .caption, .inline {
-        color: black;
+        color: inherit;
+      }
+      #audio > .inline:first-child {
+        margin-right: 6px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+      }
+      #audio .button:hover {
+        opacity: 0.75;
       }
     </style>
     <div id="audio">
