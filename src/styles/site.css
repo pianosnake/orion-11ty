@@ -314,6 +314,72 @@ slide-show:not(:defined) > img:first-child {
   background-color: #ffffff;
 }
 
+.about-back {
+  margin-bottom: 0;
+}
+
+.musician-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 960px;
+  margin: 24px auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.musician-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+.musician-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin-bottom: 8px;
+  border: 1px solid rgba(16, 35, 61, 0.16);
+  background-color: #ffffff;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.musician-card:hover img,
+.musician-card:focus-visible img {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(16, 35, 61, 0.18);
+}
+
+.musician-name {
+  font-size: 1.25em;
+  font-weight: 600;
+  color: #163a5b;
+}
+
+.musician-card:hover .musician-name {
+  text-decoration: underline;
+}
+
+.musician-intro {
+  margin-bottom: 32px;
+}
+
+.musician-instrument {
+  font-size: 0.95em;
+  opacity: 0.75;
+}
+
+@media (max-width: 800px) {
+  .musician-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .site-header {
   position: relative;
   height: 181px;
