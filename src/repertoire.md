@@ -4,8 +4,6 @@ templateEngineOverride: njk
 ---
 
 {% set pastSeasons = seasonConcerts.slice(0, seasonConcerts.length).reverse() %}
-{% set concertCount = 0 %}
-{% for season in seasonConcerts %}{% set concertCount = concertCount + season.items.length %}{% endfor %}
 
 <header class="repertoire-header">
 	<h1>Repertoire</h1>
@@ -20,7 +18,7 @@ templateEngineOverride: njk
 	</aside>
 </header>
 
-<h2 class="repertoire-archive-heading">Past seasons <span>{{ pastSeasons.length }} seasons · {{ concertCount }} programs</span></h2>
+<h2 class="repertoire-archive-heading">Past seasons</h2>
 
 <section class="repertoire-grid">
 {% for season in pastSeasons %}

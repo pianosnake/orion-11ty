@@ -19,7 +19,6 @@ templateEngineOverride: njk
 			<img src="https://res.cloudinary.com/pianosnake/image/upload/c_fill,h_450,w_650/v1523828064/bjqhhxkwm0exd8xc4k3w.jpg" alt="Orion Ensemble performance photo">
 		</slide-show>
 
-		<music-player class="home-music-player" audio-files='{{ playlist | json | safe }}'></music-player>
 	</div>
 
 	<section class="home-welcome">
@@ -47,7 +46,7 @@ templateEngineOverride: njk
 	<a class="home-card" href="/about/">
 		<span class="home-card-kicker">The ensemble</span>
 		<h2>Meet the musicians</h2>
-		<p>Four musicians, one distinctive sound: piano, violin, cello and clarinet, playing together for more than three decades.</p>
+		<p>Built around piano, string trio and clarinet, Orion is often joined by guest musicians.</p>
 		<span class="home-card-link">About Orion →</span>
 	</a>
 	<a class="home-card" href="/repertoire/">

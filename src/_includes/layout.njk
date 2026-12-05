@@ -6,9 +6,11 @@
   <title>{% if title %}{{ title }} | Orion Ensemble{% else %}Orion Ensemble{% endif %}</title>
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <link rel="stylesheet" href="/styles/site.css?v={{ '/styles/site.css' | fileHash }}">
+  <script type="importmap">{{ '' | scriptImportMap | safe }}</script>
+  <script type="module" src="/scripts/site.js?v={{ '/scripts/site.js' | fileHash }}"></script>
   {% if pageScripts %}
     {% for pageScript in pageScripts %}
-      <script type="module" src="{{ pageScript }}"></script>
+      <script type="module" src="{{ pageScript }}?v={{ pageScript | fileHash }}"></script>
     {% endfor %}
   {% endif %}
 </head>
@@ -23,6 +25,9 @@
 </script>
 <body>
   {% include "header.njk" %}
+  <div class="site-player-bar">
+    <music-player class="site-music-player" audio-files='{{ playlist | json | safe }}'></music-player>
+  </div>
   <main>
     {{ content | safe }}
   </main>
