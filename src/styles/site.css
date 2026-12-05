@@ -955,6 +955,21 @@ footer p {
     max-width: min(250px, 34vw);
   }
 
+  /* Keep all four links on one line at tablet widths (e.g. iPad portrait, 768px) */
+  .site-nav-panel {
+    gap: 12px;
+  }
+
+  .site-nav-links {
+    flex-wrap: nowrap;
+    gap: 16px;
+  }
+
+  .site-social-links {
+    gap: 10px;
+    padding-left: 0;
+  }
+
   .site-nav-link {
     font-size: 1.3rem;
   }
