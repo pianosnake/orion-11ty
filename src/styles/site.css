@@ -557,6 +557,61 @@ slide-show:not(:defined) > img:first-child {
   background-color: #ffffff;
 }
 
+.guest-heading {
+  margin-top: 64px;
+  color: #163a5b;
+}
+
+.guest-list {
+  display: grid;
+  gap: 32px;
+}
+
+.guest {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.guest-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+.guest-bio h3 {
+  margin: 0 0 10px;
+  color: #163a5b;
+  font-size: 1.4rem;
+}
+
+.guest-bio h3 span {
+  margin-left: 8px;
+  font-family: 'Avenir Next', Avenir, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  opacity: 0.75;
+}
+
+.guest-bio p {
+  margin: 0 0 12px;
+}
+
+@media (max-width: 600px) {
+  .guest {
+    grid-template-columns: 1fr;
+  }
+
+  .guest-photo {
+    width: min(100%, 240px);
+  }
+}
+
 .about-back {
   margin-bottom: 0;
 }
