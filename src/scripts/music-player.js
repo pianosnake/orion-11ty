@@ -38,6 +38,23 @@
         background: var(--music-player-play-background, transparent);
         box-shadow: var(--music-player-play-shadow, none);
       }
+      /* Colour hooks, set from the page's CSS (defaults keep everything in the text colour) */
+      #audio .button.fa-play svg circle,
+      #audio .button.fa-pause svg circle {
+        stroke: var(--music-player-play-color, currentColor);
+        stroke-width: var(--music-player-play-ring, 24);
+      }
+      #audio .button.fa-play svg path,
+      #audio .button.fa-pause svg path {
+        fill: var(--music-player-play-color, currentColor);
+      }
+      #audio .button.fa-play svg path[stroke] {
+        stroke: var(--music-player-play-color, currentColor);
+      }
+      #audio .button.fa-back svg path,
+      #audio .button.fa-next svg path {
+        fill: var(--music-player-skip-color, currentColor);
+      }
       #audio .caption {
         flex: 1;
         min-width: 0;
@@ -52,24 +69,10 @@
       }
       .caption-track {
         display: inline-flex;
+        will-change: transform;
       }
       .caption.is-scrolling .caption-copy {
         padding-right: 48px;
-      }
-      .caption.is-scrolling .caption-track {
-        animation: marquee var(--marquee-duration, 10s) linear infinite;
-      }
-      .caption.is-scrolling:hover .caption-track {
-        animation-play-state: paused;
-      }
-      @keyframes marquee {
-        0%, 12% { transform: translateX(0); }
-        100% { transform: translateX(calc(-1 * var(--marquee-distance, 0px))); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .caption.is-scrolling .caption-track {
-          animation: none;
-        }
       }
       #audio .caption a {
         color: inherit;
@@ -134,6 +137,10 @@
       // Re-check whether the track name needs to scroll when the player is resized or fonts load
       this.resizeObserver = new ResizeObserver(() => this.updateMarquee());
       this.resizeObserver.observe(this.caption);
+
+      // Pause the scrolling track name while hovered, so it can be read
+      this.caption.addEventListener('mouseenter', () => this.marqueeAnimation?.pause());
+      this.caption.addEventListener('mouseleave', () => this.marqueeAnimation?.play());
       document.fonts?.ready.then(() => this.updateMarquee());
 
       this.curIdx = 0;
@@ -256,6 +263,9 @@
       const track = this.caption.querySelector('.caption-track');
       if (!track) return;
 
+      this.marqueeAnimation?.cancel();
+      this.marqueeAnimation = null;
+
       const copy = track.querySelector('.caption-copy');
       track.querySelectorAll('.caption-copy + .caption-copy').forEach((clone) => clone.remove());
       this.caption.classList.remove('is-scrolling');
@@ -268,15 +278,21 @@
       clone.setAttribute('aria-hidden', 'true');
       track.append(clone);
 
-      // The first 12% of each loop is a pause at the start, so the moving part runs at MARQUEE_SPEED
-      const duration = distance / MusicPlayer.MARQUEE_SPEED / 0.88;
-      this.caption.style.setProperty('--marquee-distance', `${distance}px`);
-      this.caption.style.setProperty('--marquee-duration', `${duration}s`);
+      // Scroll with the Web Animations API, using plain pixel values: Safari doesn't reliably
+      // run CSS @keyframes that use var(). The first 12% of each loop is a pause at the start,
+      // so the moving part runs at MARQUEE_SPEED.
+      const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion || !track.animate) return;
 
-      // Restart the animation from the beginning for the new track
-      track.style.animation = 'none';
-      void track.offsetWidth;
-      track.style.animation = '';
+      const duration = (distance / MusicPlayer.MARQUEE_SPEED / 0.88) * 1000;
+      this.marqueeAnimation = track.animate(
+        [
+          { transform: 'translateX(0)', offset: 0 },
+          { transform: 'translateX(0)', offset: 0.12 },
+          { transform: `translateX(-${distance}px)`, offset: 1 },
+        ],
+        { duration, iterations: Infinity, easing: 'linear' }
+      );
     }
   }
 
